@@ -60,13 +60,37 @@ I enjoy developing modern websites, creating web applications, exploring data, a
 
 ---
 
-## 📈 GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=fernandyan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Fernandyan GitHub Stats"/>
+### 📈 My GitHub Stats
 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fernandyan&layout=compact&theme=tokyonight&hide_border=true" alt="Fernandyan Top Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=fernandyan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fernandyan&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" />
+
+### 🔥 GitHub Streak
+
+<img width="70%" src="https://streak-stats.demolab.com?user=fernandyan&theme=tokyonight&hide_border=true" />
+
+### 🏆 GitHub Achievements
+
+<img src="https://github-profile-trophy.vercel.app/?username=fernandyan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5" />
+
+### 📉 Contribution Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=fernandyan&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=fernandyan&color=blueviolet&style=for-the-badge)
+
+**Thanks for visiting my GitHub profile!** 🚀
 
 </div>
 
