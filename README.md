@@ -62,9 +62,23 @@ I enjoy developing modern websites, creating web applications, exploring data, a
 
 ## 📈 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fernandyan&show_icons=true&theme=tokyonight&hide_border=true)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fernandyan&layout=compact&theme=tokyonight&hide_border=true)
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=fernandyan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Fernandyan GitHub Stats"/>
+
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fernandyan&layout=compact&theme=tokyonight&hide_border=true" alt="Fernandyan Top Languages"/>
+
+</div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+  <img width="70%" src="https://streak-stats.demolab.com?user=fernandyan&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
 
 ---
 
