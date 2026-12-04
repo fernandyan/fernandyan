@@ -60,29 +60,35 @@ I enjoy developing modern websites, creating web applications, exploring data, a
 
 ---
 
-## 📊 GitHub Statistics
+### 🛠️ Tecnologias e Ferramentas
+
+**Linguagens & Frameworks**
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+*(Adicione ou remova os badges conforme a sua stack)*
+
+**Ferramentas & Bancos de Dados**
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+---
+
+### 📊 Estatísticas do GitHub
 
 <div align="center">
-
-### 📈 My GitHub Stats
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=fernandyan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fernandyan&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" />
-
-### 🔥 GitHub Streak
-
-<img width="70%" src="https://streak-stats.demolab.com?user=fernandyan&theme=tokyonight&hide_border=true" />
-
-### 🏆 GitHub Achievements
-
-<img src="https://github-profile-trophy.vercel.app/?username=fernandyan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5" />
-
-### 📉 Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fernandyan&theme=tokyo-night&hide_border=true&area=true" />
-
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=fernandyan&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fernandyan&layout=compact&langs_count=7&theme=tokyonight"/>
 </div>
+
+---
+
+### 🌐 Onde me encontrar
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu-email@gmail.com)
 
 ---
 
